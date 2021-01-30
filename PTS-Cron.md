@@ -16,7 +16,7 @@ _NOTE: Only when One App Installs_
 When installing one application, the interface is simple to work with because your only being asked one time in what to do based on the application that your deploying! Either select yes or no.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cron-solo.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cron-solo.png" width="600"/>
 </p>
 
 # 3. Mass CronJob Options
@@ -25,7 +25,7 @@ _NOTE: Requires 2 or More Apps to Install_
 Below the picture, we will describe what each choice selection results in.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cron-display.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cron-display.png" width="600"/>
 </p>
 
 ## a. No - Skip All Cron Jobs
