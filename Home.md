@@ -32,7 +32,7 @@ If you have an encrypted drive and have forgotten, not documented or not backed 
 
 Type or paste the following to backup your keys:
 ```
-sudo wget -N https://raw.githubusercontent.com/eidanyosoy/PTS-Clone/final/functions/backup-keys.sh
+sudo wget -N https://raw.githubusercontent.com/mrfret/PTS-Clone/final/functions/backup-keys.sh
 
 ```  
 
@@ -53,7 +53,7 @@ sudo apt-get update -yqq
 sudo apt-get upgrade -yqq
 sudo apt-get autoclean -yqq
 sudo apt-get install wget -y
-sudo wget -qO- https://raw.githubusercontent.com/eidanyosoy/Install/master/install.sh | sudo bash
+sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.sh | sudo bash
 
 ```
 
@@ -71,12 +71,12 @@ sudo apt-get update -yqq
 sudo apt-get upgrade -yqq
 sudo apt-get autoclean -yqq
 sudo apt-get install wget -y
-sudo wget -qO- https://raw.githubusercontent.com/eidanyosoy/Install/master/install.sh | sudo bash
+sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.sh | sudo bash
 
 ```    
-### Optional - updating your MHA-Team fork to the new eidanyosoy fork
-IDoMnCi came up with a great script to change all the links on an existing MHA-Team fork (NOT PG 8.x) to the eidanyosoy fork.
-Details - https://github.com/eidanyosoy/Install/pull/4
+### Optional - updating your MHA-Team fork to the new mrfret fork
+IDoMnCi came up with a great script to change all the links on an existing MHA-Team fork (NOT PG 8.x) to the mrfret fork.
+Details - https://github.com/mrfret/Install/pull/4
 ```
 sudo wget -qO- https://raw.githubusercontent.com/eidanyosoy/Install/master/relocate.sh | sudo bash
 
@@ -89,19 +89,19 @@ Configuring PTS fork is the same as configuring PG / PlexGuide.
 
 Then type the following to run the PTS menu: `sudo pts`
 
-* Set up and deploy Traefik ([see here](https://github.com/eidanyosoy/PTS-Team/wiki/Traefik))   
+* Set up and deploy Traefik ([see here](https://github.com/mrfret/PTS-Team/wiki/Traefik))   
 
-* Close ports using Port Guard ([see here](https://github.com/eidanyosoy/PTS-Team/wiki/PTS-Port-Guard))  
+* Close ports using Port Guard ([see here](https://github.com/mrfret/PTS-Team/wiki/PTS-Port-Guard))  
 
-* Deploy PTS Shield (GOAuth - all apps supported) [see here](https://github.com/eidanyosoy/PTS-Team/wiki/PTS-Shield)
+* Deploy PTS Shield (GOAuth - all apps supported) [see here](https://github.com/mrfret/PTS-Team/wiki/PTS-Shield)
 
-* Set up and deploy PTS-Clone. You can restore you backup keys at this stage. [see here](https://github.com/eidanyosoy/PTS-Team/wiki/PTS-Clone)
+* Set up and deploy PTS-Clone. You can restore you backup keys at this stage. [see here](https://github.com/mrfret/PTS-Team/wiki/PTS-Clone)
 
-* (Optional) Restore PTS backup (created in step 1) using PTS-Vault. [see here](https://github.com/eidanyosoy/PTS-Team/wiki/PTS-Vault---Data-Storage)
+* (Optional) Restore PTS backup (created in step 1) using PTS-Vault. [see here](https://github.com/mrfret/PTS-Team/wiki/PTS-Vault---Data-Storage)
 
-* Install desired core/community applications (Do this regardless of whether it is a fresh install with restore or overwrite)  [see here](https://github.com/eidanyosoy/PTS-Team/wiki/core-apps)
+* Install desired core/community applications (Do this regardless of whether it is a fresh install with restore or overwrite)  [see here](https://github.com/mrfret/PTS-Team/wiki/core-apps)
 
-* (Optional) If overwriting/restoring, you will need to change 2 remote path mappings in applications (NZB clients / Torrent clients / radarr / sonarr / lidarr etc)    [see here](https://github.com/eidanyosoy/PTS-Team/wiki/Remote-Path-Mappings)
+* (Optional) If overwriting/restoring, you will need to change 2 remote path mappings in applications (NZB clients / Torrent clients / radarr / sonarr / lidarr etc)    [see here](https://github.com/mrfret/PTS-Team/wiki/Remote-Path-Mappings)
 
 
 **Why do I need to change remote paths?**  
@@ -130,8 +130,8 @@ PTS  is a **fork** of PG / Plexguide, an all-in-one media solution that deploys 
 
 # 5. Recommended Reading
 
-[**[Click Here]**](https://github.com/eidanyosoy/PTS-Team/wiki/Pre-Reading) to view the list!
+[**[Click Here]**](https://github.com/mrfret/PTS-Team/wiki/Pre-Reading) to view the list!
 
 ## 6. Having Issues?
 
-[**[Click Here]**](https://github.com/eidanyosoy/PTS-Team/wiki/Common-Issues) for more information!
+[**[Click Here]**](https://github.com/mrfret/PTS-Team/wiki/Common-Issues) for more information!
