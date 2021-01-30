@@ -14,7 +14,7 @@ _**Table of Contents**_
 A newsgroup / torrent managing program that downloads NZBGet files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. NZBGet is known for it's stability and is a top recommended for use of PlexGuide over [[SABNZBD]].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nzbget.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nzbget.png" width="150"/>
 </p>
 
 # 2. Access Information
@@ -41,7 +41,7 @@ http | ipv4:6789 | Ideal Only for Local Servers
 Goto Settings in the upper right corner and then select the following News-Server from the left.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nzbget-information.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nzbget-information.png" width="600"/>
 </p>
 
 ## A. News-Servers
