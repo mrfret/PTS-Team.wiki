@@ -1,6 +1,6 @@
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-netdata.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-netdata.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 Netdata is an extremely useful program in that it will provide the server owner an immense amount of information. Depending on amount of resources the server owner has, Netdata will assist by providing information on where the server container certain choke points. Most of the choke point can easily be identified by hard-drive usage, bandwidth limitations, ram utilization, and much more!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-netdata.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-netdata.png" width="150"/>
 </p>
 
 # 2. YouTube
