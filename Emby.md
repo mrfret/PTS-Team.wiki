@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-emby2.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-emby2.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 Bringing all of your home videos, music, and photos together into one place has never been easier. Your personal Emby Server automatically converts and streams your media on-the-fly to play on any device
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-logo.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-logo.png" width="500"/>
 </p>
 
 Overall, Emby serves as a great media alternative to [[Plex]], which now there is a forked alternative project of Emby known as [[JellyFin]]. Users of Emby enjoy and make the case arguement that Emby is not invasive as [[Plex]] when it comes to a user's privacy.
@@ -46,13 +46,13 @@ NOTE: Important ~ [[https://PTS/threads/cant-access-emby-server-through-emby-con
 The user will be presented with a language selection. Set a language and select [NEXT].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config1.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config1.png" width="600"/>
 </p>
 
 The user must set a username. Type a username and link an Emby account (optional); then select [NEXT].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config2.png" width="600"/>
 </p>
 
 ## ii. Setting Your Media Libraries
@@ -65,13 +65,13 @@ In general, this part is simple to setup. General paths used are:
 Just keep in mind that other paths can be used. To make it simple, you can type the path in directly!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config3.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config3.png" width="600"/>
 </p>
 
 For the additional selections within, it's self explanatory. DO NOT turn on the chapter selections! This will tax your server and increase API calls if utilize GSuite!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config5.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config5.png" width="600"/>
 </p>
 
 ## iii. Additional User Generation
@@ -79,7 +79,7 @@ For the additional selections within, it's self explanatory. DO NOT turn on the 
 Emby enables the Administrator to invite users through invitation or through the creation of a manual account.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config6.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/emby-config6.png" width="600"/>
 </p>
 
 ### Manual Process
@@ -87,13 +87,13 @@ Emby enables the Administrator to invite users through invitation or through the
 Start the process by selecting ```Users``` under Server as shown within the picture below. Select whether or not to enable access to all libraries prior to creating the user!
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user1.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user1.png" width="600"/>
 </p>
 
 Afterwards, click the [Password] tab and set the password.
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user2.png" width="600"/>
 </p>
 
 ### Additional User Settings
@@ -121,25 +121,25 @@ Follow the steps to create an API Key for any apps if required!
 2. On the left, scroll all the way down to Expert & Select [Advanced]
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api1.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api1.png" width="200"/>
 </p>
 
 3. In the top middle, select the [Security] Tab.
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api2.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api2.png" width="400"/>
 </p>
 
 4. Select the [+] symbol and type an application name and then press [OK].
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api3.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api3.png" width="500"/>
 </p>
 
 5. Now your API Key is created and is ready for use!
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api4.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api4.png" width="500"/>
 </p>
 
 # 5. Summary
