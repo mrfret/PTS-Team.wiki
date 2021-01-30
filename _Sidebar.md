@@ -1,6 +1,6 @@
 
 ### Useful Starter Links
-1. [Introduction](https://github.com/eidanyosoy/PTS-Team/wiki)
+1. [Introduction](https://github.com/mrfret/PTS-Team/wiki)
 1. [G-Suite Signup](https://goo.gl/7NR3Da)
 1. [[Recommended NewsHosts]]
 1. [[Change Log]]
