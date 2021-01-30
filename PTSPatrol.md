@@ -12,7 +12,7 @@
 Patrol is a combination of a seamless user experience developed by PTS along with the modified use of Plex_Patrol to provide an effortless installation! PTS-Patrol does three basic things.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSpatrol-menu.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSpatrol-menu.png" width="600"/>
 </p>
 
 * Provides a series of checkers to ensure that the user is able to install the program (i.e. running plex, token generation & etc)
@@ -36,7 +36,7 @@ This option is pretty straight forward. Plex has the ability to limit slots per 
 This is the most helpful feature. A user may be utilizing your Plex Server, but then they decided to pause their video. Doing so results in the server keeping track of the video and utilizing processing power for continuous transcoding. If you set the minutes to 15, a user who has paused their video for more than 15 minutes will result in booting the user from the server and provides the user a proper notification.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSpatrol-kick.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSpatrol-kick.png" width="400"/>
 </p>
 
 # 3. Summary
