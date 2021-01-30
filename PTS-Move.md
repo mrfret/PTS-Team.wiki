@@ -25,7 +25,7 @@ _**Table of Contents**_
 PTS move was established as the transport system that was originally built for PlexGuide. PTS Move provides you the ability to transfer your files in the most simplistic manner. PTS Move no longer requires you to edit your rclone config for its setup. For the encrypted edition, the user no longer has to configure gcrypt. All of this is automated through [[PTS Clone]].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSmove-general.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSmove-general.png" width="600"/>
 </p>
 
 # 2. PTS Move Advantages - Disadvantages
