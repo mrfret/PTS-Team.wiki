@@ -24,7 +24,7 @@ _**Providers**_
 
 1. [[ACME-DNS]]
 1. [[CloudFlare]]
-   1. [CloudFlare as CDN](https://github.com/eidanyosoy/PTS-Team/wiki/CloudFlare#3a-cloudflare-as-content-delivery-network-cdn-for-plex)
+   1. [CloudFlare as CDN](https://github.com/mrfret/PTS-Team/wiki/CloudFlare#3a-cloudflare-as-content-delivery-network-cdn-for-plex)
 1. [[Digital Ocean]]
 1. [[DreamHost]]
 1. [[DuckDNS]]
