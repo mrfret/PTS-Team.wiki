@@ -11,7 +11,7 @@ _**Table of Contents**_
 So why does selecting and planning the right server matter? It seems to be a simple question to answer, but it is not. Below, we will bring up key planning points you should take into consideration and why conducting a test run will save you so much grief!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-scope.png" width="300"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-scope.png" width="300"/>
 </p>
 
 # 2. Server and Storage Planning - Conceptual
@@ -53,7 +53,7 @@ So the goal here is to define your goal. Even though you may just say, just to r
 Prior to starting, you need to define who your stakeholders are.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-stakeholder.png" width="225"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-stakeholder.png" width="225"/>
 </p>
 
 If users are located in the US, GB, and South America while your server is deployed in South Korea... what problems do you think you will encounter? Understanding who your stakeholders are, what they require from you while considering their location and needs will assist you on what type of server capabilities are required. In regards to the question above, most of the users will have issues due to their locations and where the server is located at. This process should result in the questions known as RFIs (Request for Information) to help drive your understanding of the process.
@@ -69,7 +69,7 @@ If users are located in the US, GB, and South America while your server is deplo
 Probably the most important aspect of this process.  There are users who have reported to have spent over $500 monthly on a server.  In having discussions with them, they failed to account for what type of server needed and required.  We will provide you a list of hosting providers to help you start, but plan accordingly.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-costs.png" width="300"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/planning-costs.png" width="300"/>
 </p>
 
 We recommend that you test PTS on a home virtual machine or Hetzner Cloud Server (which charges .01 penny per hour; no more than $2.49 per month).  This way, you can test what will work for you.  Be aware of each hosting companies policies, charges, and uPTSrade/downgrade cost.  For example, online.net will bill you for an entire month, if you fail to cancel by the 20th month; yes an entire month!
