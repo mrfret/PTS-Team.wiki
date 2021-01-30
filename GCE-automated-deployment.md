@@ -7,7 +7,7 @@ _**Table of Contents**_
 1. [Configuring a GCE instance](#4-Configuring-a-GCE-instance)
 
 ----
-Note: Please read the [GCE Introduction](https://github.com/eidanyosoy/PTS-Team/wiki/Google-Cloud-Instance---GCE-Feeder) before continuing
+Note: Please read the [GCE Introduction](https://github.com/mrfret/PTS-Team/wiki/Google-Cloud-Instance---GCE-Feeder) before continuing
 
 # 1. Requirements
 i. An existing PTS setup
