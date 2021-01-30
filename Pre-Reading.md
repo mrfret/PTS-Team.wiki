@@ -94,11 +94,11 @@ In this section, we'll talk about what some of the programs are in a limited man
 
 # 7. Resource Development
 
-* [Server Planning](https://github.com/eidanyosoy/PTS-Team/wiki/Server-Storage-Planning)
-* [UseNet or Bittorrent](https://github.com/eidanyosoy/PTS-Team/wiki/Usenet-or-Bittorrent)
-* [Install](https://github.com/eidanyosoy/PTS-Team/wiki/Install-PlexGuide)
-* [Extra PTS Commands](https://github.com/eidanyosoy/PTS-Team/wiki/Extra-PTS-Commands)
-* [PTS Repos](https://github.com/eidanyosoy/PTS-Team/wiki/PTS-Repos)
+* [Server Planning](https://github.com/mrfret/PTS-Team/wiki/Server-Storage-Planning)
+* [UseNet or Bittorrent](https://github.com/mrfret/PTS-Team/wiki/Usenet-or-Bittorrent)
+* [Install](https://github.com/mrfret/PTS-Team/wiki/Install-PlexGuide)
+* [Extra PTS Commands](https://github.com/mrfret/PTS-Team/wiki/Extra-PTS-Commands)
+* [PTS Repos](https://github.com/mrfret/PTS-Team/wiki/PTS-Repos)
 * [[Common Issues]]
 
 # 8. Summary
