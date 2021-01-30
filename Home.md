@@ -78,7 +78,7 @@ sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.s
 IDoMnCi came up with a great script to change all the links on an existing MHA-Team fork (NOT PG 8.x) to the mrfret fork.
 Details - https://github.com/mrfret/Install/pull/4
 ```
-sudo wget -qO- https://raw.githubusercontent.com/eidanyosoy/Install/master/relocate.sh | sudo bash
+sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/relocate.sh | sudo bash
 
 sudo ptsupdate
 
