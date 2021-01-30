@@ -17,7 +17,7 @@ _**Table of Contents**_
 Welcome to PTS Clone! PTS Clone is a suite of services that utilize RClone with a specialized custom configuration file to enable fast, hasty, and more simplified deployment through PlexGuide's deployment interface.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/pg-clone-interface.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/pg-clone-interface.png" width="600"/>
 </p>
 
 ## i. Background Information
@@ -25,7 +25,7 @@ Welcome to PTS Clone! PTS Clone is a suite of services that utilize RClone with 
 We discovered over time that editing RClone through the use of RClone config is both a simple and complex process depending on the user's requirements. The PTS team has cleaned up the config and only left directly what is required for PTS to operate. RClone can be quite overwhelming because it covers both a broad scope of services that do a great job by attempting to unify both simplicity and flexibility; both within its large scope of deploying cloud drives. By understanding how RClone operates, we are able to create PTS Clone; while providing personnel Google's Authentication for your project!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/rclone-rewrite.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/rclone-rewrite.png" width="400"/>
 </p>
 
 ## ii. Key Authentication Warning
@@ -37,7 +37,7 @@ Do **NOT** ever trust anyone who runs a project that provides OAuth from their s
 When utilizing PlexGuide the first time and selecting PTS Clone, the user must select a transport mode. Transport modes are explained in detail below.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/pg-clone-transport.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/pg-clone-transport.png" width="600"/>
 </p>
 
 ## i. Modes
