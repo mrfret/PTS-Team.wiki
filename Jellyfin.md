@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/demo-jellyfin.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/demo-jellyfin.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 Jellyfin is an open-source fork of Emby that emerged as the Emby userbase became frustrated with many features being put behind the subscription model (Emby Premiere).
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-logo.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-logo.png" width="200"/>
 </p>
 
 Info | Notes
@@ -54,13 +54,13 @@ NOTE: Important ~ [[https://PTS/threads/cant-access-emby-server-through-emby-con
 The user will be present with a language selection. Set a language and select [NEXT].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-step1.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-step1.png" width="600"/>
 </p>
 
 The user must set a username. Type a username and select [NEXT].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-step2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-step2.png" width="600"/>
 </p>
 
 ## ii. Setting Your Media Libraries
@@ -73,13 +73,13 @@ In general, this part is simple to setup. General paths used are:
 Just keep in mind that other paths can be used. To make it simple, you can type the path in directly!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-setup10.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-setup10.png" width="600"/>
 </p>
 
 For the additional selections within, it's self explanatory. DO NOT turn on the chapter selections! This will tax your server and increase API calls if utilize GSuite!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-noturn.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-noturn.png" width="600"/>
 </p>
 
 ## iii. Additional User Generation
@@ -89,13 +89,13 @@ Start by manually creating the user account.
 Start the process by selecting ```Users``` under Server as shown within the picture below. Select whether or not to enable access to all libraries prior to creating the user!
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user1.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user1.png" width="600"/>
 </p>
 
 Afterwards, click the [Password] tab and set the password.
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-user2.png" width="600"/>
 </p>
 
 ### Additional User Settings
@@ -123,25 +123,25 @@ Follow the steps to create an API Key for any apps if required!
 2. On the left, scroll all the way down to Expert & Select [Advanced]
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api1.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api1.png" width="200"/>
 </p>
 
 3. In the top middle, select the [Security] Tab.
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api2.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api2.png" width="400"/>
 </p>
 
 4. Select the [+] symbol and type an application name and then press [OK].
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api3.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api3.png" width="500"/>
 </p>
 
 5. Now your API Key is created and is ready for use!
 
 <p align="left">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api4.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/jellyfin-api4.png" width="500"/>
 </p>
 
 # 5. Summary
