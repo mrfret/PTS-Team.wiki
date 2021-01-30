@@ -7,8 +7,8 @@ _**Table of Contents**_
 # Table of Contents: SSH
 
 * [About SSH](https://github.com/eidanyosoy/PTS-Team/wiki/Access-Server---SSH#about-ssh)
-* [Turn on Xor Configure SSH](https://github.com/eidanyosoy/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
-* [PTS Forum Support](https://github.com/eidanyosoy/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
+* [Turn on Xor Configure SSH](https://github.com/mrfret/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
+* [PTS Forum Support](https://github.com/mrfret/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
 
 ## About SSH
 
