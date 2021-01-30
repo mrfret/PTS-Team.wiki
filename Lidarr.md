@@ -27,7 +27,7 @@ _**Table of Contents**_
 Lidarr is one of the most recognized programs utilized in order to obtain, maintain, and uPTSrade a user's music quality content. Lidarr operates in a hasty and efficient manner and provides a high degree of confidence in organizing and renaming files to be recognized both by [[Plex]] & [[Emby]]. For [[USENet|Usenet or BitTorrent]], Lidarr works both with [[NZBGET]] & [[SABNZBD]].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-lidarr.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-lidarr.png" width="150"/>
 </p>
 
 # 2. Access Information
@@ -120,7 +120,7 @@ Next, you will see custom and presets. Custom should only be used if the indexer
 Finally from here, type/paste in the API key and then [Save].
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-index1.png"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-index1.png"/>
 </p>
 
 ## b. Setting Up a Downloader
@@ -136,7 +136,7 @@ This part is generally easy to accomplish. It is recommend to have [[NZBGET]] or
 You only have two choices primarily to choose from. Select either [[NZBGET]] or [[SABNZBD]] and then follow the instructions below based on your choice.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-download2.png"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-download2.png"/>
 </p>
 
 ### ii. Setting up NZBGET
