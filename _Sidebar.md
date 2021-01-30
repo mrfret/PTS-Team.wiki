@@ -19,7 +19,7 @@
 <details open><summary><strong>PTS-Team</strong></summary>
 
 1. [[SSH Server Access]]
-1. [Install PTS](https://github.com/eidanyosoy/PTS-Team/wiki)
+1. [Install PTS](https://github.com/mrfret/PTS-Team/wiki)
 1. [[WatchTower]]
 1. [[Remote Path Mappings]]
 
