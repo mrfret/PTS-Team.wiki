@@ -5,7 +5,7 @@
 ----
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cadvisor.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cadvisor.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -23,7 +23,7 @@ cAdvisor (Container Advisor) provides an understanding of the resource usage and
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-cadvisor.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-cadvisor.png" width="150"/>
 </p>
 
 
