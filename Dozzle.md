@@ -4,7 +4,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://github.com/amir20/dozzle/raw/master/demo.gif" width="450"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://github.com/amir20/dozzle/raw/master/demo.gif" width="450"/>
 </p>
 
 _**Table of Contents**_
