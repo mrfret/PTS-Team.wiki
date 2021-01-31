@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/euedLTl.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/euedLTl.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -35,7 +35,7 @@ Includes McMyAdmin front end and built-in (standard) Minecraft server.
 -----------------------------------------------
 When you first try to access the McMyAdmin web interface, you'll be "greeted" by a denied access image:
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/4rMVbZ3.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/4rMVbZ3.png" width="500"/>
 </p>
 In order to access McMyAdmin you have to "initialize" the default username, and then change it.
 **Note that for all commands below that need to be typed that have quotes around them - DON'T type the quotes!**
