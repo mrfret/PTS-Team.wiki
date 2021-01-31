@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-custom.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-custom.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -28,13 +28,13 @@ Adding your custom containers to PlexGuide is very simple to do.  There is no ne
 Within terminal, type ```cd /opt/mycontainers```.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-cd.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-cd.png" width="400"/>
 </p>
 
 The easiest way to add your own container is by using the template placed within the folder.  To view the template, type ```ls /opt/mycontainers```.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-template.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-template.png" width="400"/>
 </p>
 
 Copy the template within by typing: ```cp /opt/mycontainers/_template.yml app.yml```
@@ -42,13 +42,13 @@ Copy the template within by typing: ```cp /opt/mycontainers/_template.yml app.ym
 Note that app.yml can be called anything; it just needs to end with the .yml extension. For the rest of this guide, we will call it app.yml for simplicity. Below, you will see that the file is generated. From here, type ```nano /opt/mycontainers/app.yml```
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-app.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-app.png" width="600"/>
 </p>
 
 Now that your custom container is set, it will show up in PTSbox!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-PTSbox.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-PTSbox.png" width="600"/>
 </p>
 
 # 4. Editing Instructions
@@ -58,7 +58,7 @@ Editing the file is easy to do. The first part is to establish the containers, r
 Leave **PART B** alone. This portion ensures that common variables are executed to ensure that your custom container deploys!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step1.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step1.png" width="600"/>
 </p>
 
 **PART C** is what enables PTS AppGuard.  This may change in the future, but if you want your container exempt, remove this first line.
@@ -66,7 +66,7 @@ Leave **PART B** alone. This portion ensures that common variables are executed 
 **PART D** is what enables your domains and subdomains for your programs.  I would recommend that you not utilize this.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step2.png" width="600"/>
 </p>
 
 **PART E** is where you would normally configure your data paths.  You should follow the guides of the container that you're trying to configure. ```path.stdout``` is reserved for where data is being processed; such as a second drive. If did does not matter to you, you can omit and turn it into /mnt or whatever you choose.
@@ -74,7 +74,7 @@ Leave **PART B** alone. This portion ensures that common variables are executed 
 **PART F** is where you set your environmental variables.  Unless you're required to add more, it's recommended to leave it alone.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step3.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step3.png" width="600"/>
 </p>
 
 **PART G** is the key piece required to execute the container.  Normally, you shouldn't have to modify this.  If you need to, please do.
