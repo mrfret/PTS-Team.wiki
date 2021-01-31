@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://github.com/Flexget/webui/blob/develop/src/images/header.png?raw=true" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://github.com/Flexget/webui/blob/develop/src/images/header.png?raw=true" width="400"/>
 </p>
 
 _**Table of Contents**_
