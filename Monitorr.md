@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-monitorr.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-monitorr.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -22,12 +22,12 @@ Additional Traefik Subdomains:  None
 
 Desktop web interface:
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/wzcmGFY.png" width="720"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/wzcmGFY.png" width="720"/>
 </p>
 
 Mobile web interface:
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/JLANkme.jpg" height="640"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/JLANkme.jpg" height="640"/>
 </p>
 
 
