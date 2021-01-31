@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-organizr.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-organizr.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 Organizr is a web application that builds out all of your services within a single location. Rather than typing each port or subdomain to access your programs, you will be able to utilize everything as a bookmark for all your applications. Organizr utilizes a streamlined interface that will enable you to view all of your programs such as NZBGET, Sonnar, and Radarr. The Organizr Team takes pride in their project and their goal is to makes it easy for yourself, shared friends and family members, and others to utilize your server for simple access control.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-org.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-org.png" width="200"/>
 </p>
 
 # 2. Access Information
