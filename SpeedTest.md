@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-speedtest.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-speedtest.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 [Speedtest](https://github.com/adolfintel/speedtest) is a dead simple way of testing your server's [[bandwidth|Bandwidth]] connection speeds. It simply utilizes HTML5, which means that users do not have to plug or install anything special for this to work. Just ensure to have a modern browser.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-speedtest2.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-speedtest2.png" width="600"/>
 </p>
 
 # 2. PTS YouTube
