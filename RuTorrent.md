@@ -1,6 +1,6 @@
 ----
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-rutorrent.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-rutorrent.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -20,7 +20,7 @@ _**Table of Contents**_
 ruTorrent is a web frontend for rtorrent designed to emulate the look and feel of µTorrent WebUIso its appearance is quite similar to the “parent”. The name “ruTorrent” is the combination of µTorrent and rtorrent.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-rutorrent.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-rutorrent.png" width="150"/>
 </p>
 
 ## 2. Access Information
@@ -48,7 +48,7 @@ Click the Gear Icon
 Click Ratio Group on Menu and change Row #1 to ratio 0: Min 0; Max 0; UL, MIB 0, Time 0 with Action Stop.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com//news/wp-content/uploads/2018/08/68747470733a2f2f692e63797265782e696f2f65636f6f626d2e706e67-768x644.png"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com//news/wp-content/uploads/2018/08/68747470733a2f2f692e63797265782e696f2f65636f6f626d2e706e67-768x644.png"/>
 </p>
 
 This should stop the torrent right away. Please make sure it works before messing with the values.
@@ -60,7 +60,7 @@ Good read: https://www.invitehawk.com/topic/66445-the-rutorrent-ratio-groups-tut
 Click Ratio Group on Menu and change Row #1 to ratio 0: Min 200; Max 200; UL, MIB 50, Time 0 with Action Remove
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/lw0V0zt.jpg" />
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/lw0V0zt.jpg" />
 </p>
 
 ------
@@ -68,7 +68,7 @@ Click Ratio Group on Menu and change Row #1 to ratio 0: Min 200; Max 200; UL, MI
 
 ## 4. Download Connection
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/WZmhGvh.jpg" />
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/WZmhGvh.jpg" />
 </p>
 
 ------
@@ -82,7 +82,7 @@ Optional: enable torrent watch with the path `/mnt/torrent/watch`
 # 6. ruTorrent auto unpack
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/news/wp-content/uploads/2019/01/rutorrent-unpack.jpg" />
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/news/wp-content/uploads/2019/01/rutorrent-unpack.jpg" />
 </p>
 
 ------
