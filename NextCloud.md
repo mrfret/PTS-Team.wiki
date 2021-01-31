@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-nextcloud.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-nextcloud.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -18,7 +18,7 @@ _**Table of Contents**_
 Nextcloud offers industry-leading on-premises file sync and online collaboration technology. Our expertise is in combining the convenience and ease of use of consumer-grade solutions like Dropbox and Google Drive with the security, privacy and control business needs.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nextcloud.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nextcloud.png" width="200"/>
 </p>
 
 # 2. Access Information
@@ -40,7 +40,7 @@ NextCloud takes security seriously, so you cannot access the program via a stand
 When loading up NextCloud, it requires to create an administrative account. Create on and then click [Finish Setup]
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nextcloud-login2.png">
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nextcloud-login2.png">
 </p>
 
 When everything is completed, you should see the following below!
