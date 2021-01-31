@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sab.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sab.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -15,7 +15,7 @@ _**Table of Contents**_
 
 A newsgroup / torrent managing program that downloads NZB files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. SABnzbd is known for it's easy to use user interface.
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sabnzbd-banner.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sabnzbd-banner.png" width="400"/>
 </p>
 
 # 2. Access Information
