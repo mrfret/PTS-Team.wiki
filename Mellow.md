@@ -17,7 +17,7 @@ _**Table of Contents**_
 Mellow creates a Discord Bot which can communicate with several APIs like [[Ombi]], [[Sonarr]], [[Radarr]] and [[Tautulli]]. From the bot, in Discord, you can search and request in Ombi, get a list of all content from Tautulli and more !
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-mellow.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-mellow.png" width="150"/>
 </p>
 
 
