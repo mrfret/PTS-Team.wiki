@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-tautulli.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-tautulli.png" width="500"/>
 </p>
 _**Table of Contents**_
 
@@ -18,7 +18,7 @@ _**Table of Contents**_
 Tautulli is a great way to gather information on how your Plex Server is being utilized, what users are playing, and enabling certain notifications and access controls for your users. With [[Plex's|Plex]] new ability to graph user bandwidth and info, Tautulli may not require deployment unless specific capabilities enhance your server. Tautulli for legacy users was known as PlexPy in the past.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-tautulli.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-tautulli.png" width="150"/>
 </p>
 
 # 2. PTS YouTube
@@ -43,7 +43,7 @@ Default Pass: guide
 Click <kbd class="platform-all">Sign In</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step0.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step0.png" width="400"/>
 </p>
 
 ----
@@ -51,7 +51,7 @@ Click <kbd class="platform-all">Sign In</kbd>
 Next, the following image should load as seen below. Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step1.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step1.png" width="400"/>
 </p>
 
 ----
@@ -60,7 +60,7 @@ Next, the following image should load as seen below. Click <kbd class="platform-
 1. When done, Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step2.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step2.png" width="400"/>
 </p>
 
 ----
@@ -71,7 +71,7 @@ Next, the following image should load as seen below. Click <kbd class="platform-
 1. When done, Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step3.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step3.png" width="400"/>
 </p>
 
 ----
@@ -79,7 +79,7 @@ Next, the following image should load as seen below. Click <kbd class="platform-
 1. Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step4.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step4.png" width="400"/>
 </p>
 
 ----
@@ -87,7 +87,7 @@ Next, the following image should load as seen below. Click <kbd class="platform-
 1. Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step5.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step5.png" width="400"/>
 </p>
 
 ----
@@ -95,7 +95,7 @@ Next, the following image should load as seen below. Click <kbd class="platform-
 1. Click <kbd class="platform-all">Next</kbd>
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step6.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/tautulli-step6.png" width="400"/>
 </p>
 
 That's it!
