@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-airsonic.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-airsonic.png" width="500"/>
 </p>
 
 Quick Reference - [http://airsonic.PTS](http://airsonic.PTS)
@@ -22,7 +22,7 @@ _**Table of Contents**_
 Airsonic is a free, web-based media streamer, providing ubiquitious access to your music. Use it to share your music with friends, or to listen to your own music while at work. You can stream to multiple players simultaneously, for instance to one player in your kitchen and another in your living room.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-airsonic.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-airsonic.png" width="600"/>
 </p>
 
 Airsonic is designed to handle very large music collections (hundreds of gigabytes). Although optimized for MP3 streaming, it works for any audio or video format that can stream over HTTP, for instance AAC and OGG. By using transcoder plug-ins, Airsonic supports on-the-fly conversion and streaming of virtually any audio format, including WMA, FLAC, APE, Musepack, WavPack and Shorten.
@@ -52,7 +52,7 @@ http | ipv4:4040 | Ideal Only for Local Servers
 First, you must access the panel by typing the username & password in combo of admin/admin.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/airsonic-login.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/airsonic-login.png" width="600"/>
 </p>
 
 Once you are logged, follow these steps to change the username and password
@@ -68,7 +68,7 @@ ii. Configure Music Directory
 In the picture below, there is a picture of an example on what to put in. Ensure that your path start with /mnt/unionfs and point the rest of the path according to wherever your music directory is.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/3DgmbPt.png" width="1000"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/3DgmbPt.png" width="1000"/>
 </p>
 
 Afterwards on the lefthand side, there should be an update and reflection on how large your library is. If you have a Sonos system, click the settings tab and select Sonos and turn on the option.
