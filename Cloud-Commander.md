@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cloudcmd.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cloudcmd.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -18,7 +18,7 @@ _**Table of Contents**_
 Cloud Commander is an a quick an efficient way to access your files through the use of a browser.  Not only does Cloud Commander assist you with file management, but a user is can upload, download, rename files, and even run terminal commands!
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cloudcmd-logo.png" width="400"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cloudcmd-logo.png" width="400"/>
 </p>
 
 Case in point, Cloud Commander was originally utilized for PTS's Legacy Super Transfer2, but now serves as an additional application to assist you in the use of your server!
