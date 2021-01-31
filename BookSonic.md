@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-booksonic2.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-booksonic2.png" width="500"/>
 </p>
 
 Quick Reference - [http://booksonic.PTS](http://airsonic.PTS)
@@ -22,7 +22,7 @@ _**Table of Contents**_
 Booksonic is a server and an app for streaming your audiobooks to any pc or android phone. Most of the functionality is also available on other platforms that have apps for subsonic.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/booksonic-logo.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/booksonic-logo.png" width="600"/>
 </p>
 
 # 2. Access Information
@@ -42,7 +42,7 @@ Will Add
 First, you must access the panel by typing the username & password in combo of admin/admin.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/booksonic-front.png" width="600"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/booksonic-front.png" width="600"/>
 </p>
 
 # 5. Summary
