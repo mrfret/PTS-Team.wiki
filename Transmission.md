@@ -16,7 +16,7 @@ You need to specify your provider and credentials with environment variables, as
 It also bundles an installation of Tinyproxy to also be able to proxy web traffic over your VPN, as well as scripts for opening a port for Transmission if you are using PIA or Perfect Privacy providers.
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/transmission/transmission/master/web/images/webclip-icon.png" width="150"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/transmission/transmission/master/web/images/webclip-icon.png" width="150"/>
 </p>
 
 # 2. Access Information
