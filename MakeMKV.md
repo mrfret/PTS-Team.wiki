@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/demo-jellyfin.png" width="500"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/demo-jellyfin.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -15,7 +15,7 @@ _**Table of Contents**_
 MakeMKV is your one-click solution to convert video that you own into a free and patents-unencumbered format that can be played everywhere. MakeMKV is a format converter, otherwise called "transcoder".
 
 <p align="center">
-<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/mkv.png" width="200"/>
+<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/mkv.png" width="200"/>
 </p>
 
 It converts the video clips from a proprietary (and usually encrypted) disc into a set of MKV files, preserving most information but not changing it in any way. The MKV format can store multiple video/audio tracks with all meta-information and preserve chapters.
