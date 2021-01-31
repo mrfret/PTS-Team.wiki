@@ -26,8 +26,8 @@ Your devTeam from PTS
 
 --------------
 
-   2. [Auto Upload for Sonarr and Lidarr](https://github.com/eidanyosoy/PTS-Team/wiki/Auto-Upload-for-Sonarr-and-Lidarr)
-   3. [Auto Delete Log over script](https://github.com/eidanyosoy/PTS-Team/wiki/Auto-Delete-Log)
-   4. [Plex Plugin DB Backup](https://github.com/eidanyosoy/PTS-Team/wiki/Plex-Plugin-DB-Backup)
-   5. [Plex Fast Backup](https://github.com/eidanyosoy/PTS-Team/wiki/Plex-fast-BACKUP)
+   2. [Auto Upload for Sonarr and Lidarr](https://github.com/mrfret/PTS-Team/wiki/Auto-Upload-for-Sonarr-and-Lidarr)
+   3. [Auto Delete Log over script](https://github.com/mrfret/PTS-Team/wiki/Auto-Delete-Log)
+   4. [Plex Plugin DB Backup](https://github.com/mrfret/PTS-Team/wiki/Plex-Plugin-DB-Backup)
+   5. [Plex Fast Backup](https://github.com/mrfret/PTS-Team/wiki/Plex-fast-BACKUP)
 --------------
