@@ -1,4 +1,4 @@
-BE AWARE THIS IS A WORK IN PROGRESS. I BARELY HAVE A CLUE SO USE AT YOUR OWN RISK!!!
+## THIS IS STILL A WORK IN PROGRESS. The wiki is not up to date yet. Use at your own risk!
 
 _**Table of Contents**_
 
