@@ -21,7 +21,7 @@ Your PTS backup can be used to restore your applications in PTS fork after insta
 
 Type the following to access your current build's menu: `sudo pgblitz`    
 Select  `[7] PG vault [Backup & Restore]`  then  
-Select  `[1] Utlizie PG Vault`  then  
+Select  `[1] Utlize PG Vault`  then  
 Select  `[1] Data Backup`  -
 
 At this stage you can either type `all` (to backup all apps) OR `appname` (to queue/stack apps which you would like to backup) followed by typing `A`.  
@@ -60,29 +60,6 @@ sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.s
 The installation will then take you through the setup which is self-explanatory.  
 
 
-### Alternative method of installing PTS fork (without removing your current build)
-
-**NOTE** This has currently only been tested with PG v8.5-8.7  
-
-Type or paste the following:
-
-```
-sudo apt-get update -yqq
-sudo apt-get upgrade -yqq
-sudo apt-get autoclean -yqq
-sudo apt-get install wget -y
-sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.sh | sudo bash
-
-```    
-### Optional - updating your MHA-Team fork to the new mrfret fork
-IDoMnCi came up with a great script to change all the links on an existing MHA-Team fork (NOT PG 8.x) to the mrfret fork.
-Details - https://github.com/mrfret/Install/pull/4
-```
-sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/relocate.sh | sudo bash
-
-sudo ptsupdate
-
-```
 ## Configuring PTS
 
 Configuring PTS fork is the same as configuring PG / PlexGuide.
