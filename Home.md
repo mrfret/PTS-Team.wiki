@@ -49,10 +49,10 @@ Once your server has an OS installed, login to your server using SSH.
 Type or paste the following to install PTS fork:  
 
 ```
-sudo apt-get update -yqq
-sudo apt-get upgrade -yqq
-sudo apt-get autoclean -yqq
-sudo apt-get install wget -y
+sudo apt-get update -yqq && sudo apt-get upgrade -yqq && sudo apt-get autoclean -yqq
+
+sudo apt-get install wget -y  #Not really needed anymore but just in case
+
 sudo wget -qO- https://raw.githubusercontent.com/mrfret/Install/master/install.sh | sudo bash
 
 ```
