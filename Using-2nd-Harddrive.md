@@ -18,6 +18,8 @@ The problem that you'll run into with PlexGuide is that all of your stuff downlo
 
 The following instructions will assist you in SETTING up your second hard drive.
 
+**Don't do it after installing PTS it will break everything .**
+
 To check, type **df -h** and if you notice your OTHER HD not there, you need to follow the steps below.
 
 
