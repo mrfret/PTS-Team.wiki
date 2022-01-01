@@ -1,11 +1,4 @@
 
-
-<br>
-
-<p align="center"><kbd><img src="https://PGBlitz.com//wikipics/PTSlogo-move.gif" width="600""></kbd></p>
-
-<br>
-
 _**Table of Contents**_
 
 1. [Intro](#1-intro)
@@ -19,7 +12,7 @@ With PTS Vault, you do not need to trust or transmit your information to a third
 
 # 2. Basic Information
 
-Utilizing PTS Vault is fairly simple. Use it to recover and restore data. PTS Vault has been rewritten to make the execution more simple for you! Just ensure to have [[ PTS Move ]] or [[ PTS Blitz ]] deployed through [[ PTS Clone ]], which requires the [[ GDrive ]] portion of rclone. 
+Utilizing PTS Vault is fairly simple. Use it to recover and restore data. PTS Vault has been rewritten to make the execution more simple for you! Just ensure to have [[ PTS Blitz ]] deployed through [[ PTS Clone ]], which requires the [[ GDrive ]] portion of rclone. 
 
 # 3. PTS Vault - Backing Up Data
 
