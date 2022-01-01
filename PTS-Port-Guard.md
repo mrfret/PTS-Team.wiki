@@ -16,7 +16,7 @@ NOT RECORDED YET
 
 # 3. Actions
 
-* Visit PTS Protect from the main menu
+* Visit PTS Port Guard from the main menu
 * Turn on/off Port Guard
 * Let the containers rebuild and that's it!
 
