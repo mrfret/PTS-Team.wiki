@@ -89,20 +89,9 @@ If using blitz, run `blitz` in the cli and check the log. Duplicate directory wa
 ### Sonarr/Radarr is moving my downloads to /movies or /tv and not /mnt/unionfs/tv or /mnt/unionfs/movies
 You either misconfigured the Remote Download Mappings or you failed to add them. Please consult sonarr/radarr wikis and make sure you did everything.
 
-### Plex sees the newly downloaded files, then they disappear!
-It sounds like you didn't setup sonarr/radarr to connect to plex so sonarr/radarr can tell plex to rescan when downloads are completed/moved/renamed. Make sure all 3 options are set.
 
-### Rclone not operational status on pgui.domain.com
-Are you running two servers? Yes: do both servers Rclone services use the same API keys (Client ID/Secret ID)? Yes: 1 API KEY per Rclone instance! Change the API keys!
 
 ### Docker containers not deploying or stopping
 Did you get an error Cannot connect to the Docker daemon and you have docker installed?
 Uninstall docker and let the PTS script re-install this is a permissions error. 
 
-### I get some other errors HELP ME!
-If you're having an issue with an app, redeploy it first. Make sure you scroll up and copy the entire output from the deployment and put in on Pastebin and share it with us. We need this to help. Also, don't forget to tell us if you're using move or blitz, what version of PTS you're on and when's the last time you deployed mounts/apps.
-
-### Do you have a discord channel?
-We do - Look under pgblitz-pts-support on https://discord.gg/cKsMwMZ
-
-There are common sense rules you have to follow.
