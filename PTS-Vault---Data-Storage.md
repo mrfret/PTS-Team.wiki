@@ -18,9 +18,7 @@ Utilizing PTS Vault is fairly simple. Use it to recover and restore data. PTS Va
 
 ## i. PTS YouTube - PTS Vault Data Backup
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=ZKZJ-dvftzY&t" target="_blank"><img src="https://www.youtube.com/watch?v=ZKZJ-dvftzY&t" width="600"/>
-</p>
+https://www.youtube.com/watch?v=ZKZJ-dvftzY&t
 
 ## ii. Information
 
@@ -30,9 +28,7 @@ Pending writeup. Please watch the YouTube video above!
 
 ## i. PTS YouTube - PTS Vault Restoring Data
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=u-VD8PEd66o&t=10s" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSvault-restore.png" width="600"/>
-</p>
+https://www.youtube.com/watch?v=u-VD8PEd66o&t=10s
 
 ## ii. Information
 
