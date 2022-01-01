@@ -43,10 +43,6 @@ PTS Shield utilizes Google's OAuth in conjunction with [[Traefik]] and [Thomsedd
    * Make sure you hit Enter to actually add it before you save!
 * Create: When finished, click the create button.
 
-<p align="center">
-<a href="https://github.com/mrfret/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/pg-sh2.png" width="500"/>
-</p>
-
 ## 4. PTS Actions
 
 Just notes until snapshots are taken:
